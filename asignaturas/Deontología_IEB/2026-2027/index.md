@@ -9,9 +9,13 @@
 
 - **Sistema de Evaluación Liberatoria**:
   - Evaluación continua articulada en **dos exámenes parciales liberatorios**.
-  - Obteniendo una calificación media de aprobado (mínimo 5,0) entre ambos parciales, el alumno **libera la asignatura y queda exento de realizar el examen final ordinario**.
+  - **Requisitos para liberar por parciales**: Para liberar la asignatura por evaluación continua y quedar exento de concurrir al examen final ordinario, es necesario cumplir conjuntamente:
+    1. Obtener una calificación **mínima de 6,0 en cada parcial** (al menos 6,0 tanto en el primer parcial como en el segundo parcial).
+    2. Obtener una **nota media superior a 6,0 (> 6,0)** entre ambos parciales.
+  - Los alumnos que no alcancen estos dos requisitos deberán presentarse al examen final ordinario.
   - *Primer Parcial Liberatorio*: Celebrado el 5 de noviembre de 2026 (Bloques 1 al 4).
-- **Examen Final Ordinario**: Convocatoria fijada por Jefatura de Estudios del IEB para alumnos que no liberen por evaluación continua.
+  - *Segundo Parcial Liberatorio*: Celebrado el 26 de noviembre de 2026 (Bloques 5 al 7).
+- **Examen Final Ordinario**: Convocatoria oficial fijada por Jefatura de Estudios del IEB para alumnos que no liberen por evaluación continua.
 
 ## 🧭 Estructura del Curso y Evaluación
 - **Bloques temáticos**:
@@ -66,7 +70,7 @@
 - [29/10/2026 - Deontología Session 15](./01_transcripciones/2026_10_29_IEB_Deontología_Session_15.md)
 - [12/11/2026 - Deontología Session 16](./01_transcripciones/2026_11_12_IEB_Deontología_Session_16.md)
 - [16/11/2026 - Deontología Session 17](./01_transcripciones/2026_11_16_IEB_Deontología_Session_17.md)
-- [19/11/2026 - Deontología Session 19](./01_transcripciones/2026_11_19_IEB_Deontología_Session_19.md)
-- [23/11/2026 - Deontología Session 20](./01_transcripciones/2026_11_23_IEB_Deontología_Session_20.md)
+- [19/11/2026 - Deontología Session 18](./01_transcripciones/2026_11_19_IEB_Deontología_Session_18.md)
+- [23/11/2026 - Deontología Session 19](./01_transcripciones/2026_11_23_IEB_Deontología_Session_19.md)
 
 <!-- AUTO-GENERATED: END -->

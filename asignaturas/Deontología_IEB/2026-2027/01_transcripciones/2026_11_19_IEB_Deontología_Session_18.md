@@ -1,8 +1,8 @@
 ---
 titulo: "IEB – Deontología Profesional – Sesión 19: Ética, información y responsabilidad en la empresa"
 fecha: 2026-11-19
-curso: "Deontología Profesional (Fall 2026)"
-sesion: 19
+curso: Deontología Profesional (Fall 2026)
+sesion: 18
 asignatura: Deontología Profesional
 institucion: IEB
 tipo: sesion
@@ -14,7 +14,7 @@ task_estado: TASK_392
 
 # IEB – Deontología Profesional
 
-## Sesión 19 — Ética, información y responsabilidad en la empresa
+## Sesión 18 — Ética, información y responsabilidad en la empresa
 
 ## 1. Ética e información
 
@@ -515,7 +515,7 @@ Sino también:
 ---
 
 # Transcripción
-19 de noviembre de 2026, 10:38a.m.
+19 de noviembre de 2026, 10:38 a.m.
 1 h 44 min 27 s
 Grabando.  
 Por otro lado, como me enchufo aquí, me gustaría enchufarme.  

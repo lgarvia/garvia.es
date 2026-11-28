@@ -1,6 +1,15 @@
 # Publicaciones en LinkedIn
 
 <!-- AUTO-GENERATED: START -->
+- **26/11/2026** — ¿Quién pagará las promesas del Gobierno?  
+  📌 [Ver publicación](https://www.linkedin.com/posts/garvia_qui%C3%A9n-pagar%C3%A1-las-promesas-del-gobierno-ugcPost-7531522116693839872-Oz2y/)
+
+- **25/11/2026** — No es lo mismo GASTAR que INVERTIR,  
+  📌 [Ver publicación](https://www.linkedin.com/posts/garvia_no-es-lo-mismo-gastar-que-invertir-invertir-share-7531035305466851328-MoMb/)
+
+- **23/11/2026** — Una vuelta más a las pensiones  
+  📌 [Ver publicación](https://www.linkedin.com/posts/garvia_una-vuelta-m%C3%A1s-a-las-pensiones-el-empleo-ugcPost-7530347584503205889-lZ8i/)
+
 - **19/11/2026** — ¿Estamos locos? El teatro de la salida a bolsa de Anthropic  
   📌 [Ver publicación](https://www.linkedin.com/posts/garvia_estamos-locos-el-teatro-de-la-salida-a-share-7528948005048209408-OUxz/)
 

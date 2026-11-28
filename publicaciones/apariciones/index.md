@@ -1,5 +1,20 @@
 # Apariciones en medios
 
+- **28/11/2026** — Cope · Fernado Haro · Reincorporación de Jensen Huang al frente de Nvidia tras las caídas bursátiles  
+  📌 [Ver intervención](https://www.cope.es/programas/la-manana-fin-de-semana/horas-completas/06-00h-28-nov-2026-manana-semana-20261128_3484175.html)
+
+- **27/11/2026** — Cope · Miriam Garriga · Extremadura, la comunidad con los salarios más bajos de España: cuatro de cada diez trabajadores cobran menos de 1.640 euros  
+  📌 [Ver intervención](https://www.cope.es/emisoras/extremadura/noticias/extremadura-comunidad-salarios-bajos-espana-cuatro-diez-trabajadores-cobran-1-640-euros-20261126_3482762.html)
+
+- **25/11/2026** — Cuatro · Todo es mentira · Luis Garvía, economista, tras la advertencia de Bruselas a España por el gasto público: “Las consecuencias las sufrirá el Gobierno que entre”  
+  📌 [Ver intervención](https://www.mediasetinfinity.es/programas-tv/todo-es-mentira/2026/top-videos/luis-garvia-economista-advertencia-bruselas-espana-gasto-publico-40_020696768/player/)
+
+- **24/11/2026** — Intereconomía · A media sesión · Análisis económico con Luis Garvía: regreso de Jensen Huang a Nvidia  
+  📌 [Ver intervención](https://www.intereconomia.com/programas/analisis-economico-con-luis-garvia-regreso-de-jensen-huang-a-nvidia-20261124-1233/)
+
+- **23/11/2026** — ABC · Adrián Espallargas · La banca española da todo el crédito a la revolución de los algoritmos  
+  📌 [Ver intervención](https://www.abc.es/economia/banca-espanola-credito-revolucion-algoritmos-20261123131310-nt_amp.html)
+
 - **19/11/2026** — Capital Radio · Rocio Arviza · Luis Garvía sobre la salida a bolsa de Anthropic "Lo controlan todo"  
   📌 [Ver intervención](https://youtu.be/U17oqcudLwQ?si=CDVF_-5RL5FXsfrC)
 

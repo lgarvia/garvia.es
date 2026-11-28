@@ -1,8 +1,8 @@
 ---
 titulo: "IEB – Deontología Profesional – Sesión 20: Complejidad, tecnología y autonomía de pensamiento"
 fecha: 2026-11-23
-curso: "Deontología Profesional (Fall 2026)"
-sesion: 20
+curso: Deontología Profesional (Fall 2026)
+sesion: 19
 asignatura: Deontología Profesional
 institucion: IEB
 tipo: sesion
@@ -11,7 +11,7 @@ estado: preparado
 
 # IEB – Deontología Profesional
 
-## Sesión 20 — Complejidad, tecnología y autonomía de pensamiento
+## Sesión 19 — Complejidad, tecnología y autonomía de pensamiento
 
 ## 1. La última sesión de contenido
 
@@ -547,7 +547,7 @@ es el espacio de la ética.
 ---
 
 # Transcripción
-23 de noviembre de 2026, 10:37a.m.
+23 de noviembre de 2026, 10:37 a.m.
 1 h 57 min 12 s
 Sí.  
 Bien, os cuento.  
