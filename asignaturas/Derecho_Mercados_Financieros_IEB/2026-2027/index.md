@@ -39,5 +39,6 @@
 - [18/11/2026 - Sesión 2 Bme, Mercados Organizados, Otc Y Supervisores](./01_transcripciones/2026_11_18_IEB_Sesión_2_BME, mercados organizados, OTC y supervisores.md)
 - [23/11/2026 - Sesión 3 Mercados Financieros, Renta Fija, Renta Variable Y Derivados](./01_transcripciones/2026_11_23_IEB_Sesión_3_Mercados financieros, renta fija, renta variable y derivados.md)
 - [25/11/2026 - Sesión 4 Entidades De Crédito](./01_transcripciones/2026_11_25_IEB_Sesión_4_Entidades de crédito.md)
+- [30/11/2026 - Sesión 5 Seguros](./01_transcripciones/2026_11_30_IEB_Sesión_5_Seguros.md)
 
 <!-- AUTO-GENERATED: END -->

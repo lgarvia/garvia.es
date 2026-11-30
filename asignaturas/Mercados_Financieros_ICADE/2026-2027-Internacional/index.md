@@ -55,5 +55,6 @@
 - [18/11/2026 - Financial Markets Session 15 Recap](./01_transcripciones/2026_11_18_Financial_Markets_Session_15_Recap.md)
 - [23/11/2026 - Financial Markets Session 16 Recap](./01_transcripciones/2026_11_23_Financial_Markets_Session_16_Recap.md)
 - [25/11/2026 - Financial Markets Session 17 Recap](./01_transcripciones/2026_11_25_Financial_Markets_Session_17_Recap.md)
+- [30/11/2026 - Financial Markets Session 18 Recap](./01_transcripciones/2026_11_30_Financial_Markets_Session_18_Recap.md)
 
 <!-- AUTO-GENERATED: END -->

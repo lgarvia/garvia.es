@@ -81,5 +81,6 @@
 - [18/11/2026 - Nyu Foundations Of Finance Session 23 Ficha](./01_transcripciones/2026_11_18_NYU_Foundations_of_Finance_Session_23_Ficha.md)
 - [23/11/2026 - Nyu Foundations Of Finance Session 24 Ficha](./01_transcripciones/2026_11_23_NYU_Foundations_of_Finance_Session_24_Ficha.md)
 - [25/11/2026 - Nyu Foundations Of Finance Session 25 Ficha](./01_transcripciones/2026_11_25_NYU_Foundations_of_Finance_Session_25_Ficha.md)
+- [30/11/2026 - Nyu Foundations Of Finance Session 26 Ficha](./01_transcripciones/2026_11_30_NYU_Foundations_of_Finance_Session_26_Ficha.md)
 
 <!-- AUTO-GENERATED: END -->
