@@ -9,13 +9,15 @@
     - Regular class slot for all other students.
     - Location: NYU Madrid (Calle del Barquillo, 13).
   - **Weight**: 45% of the overall course grade.
-  - **Format**: Comprehensive written exam covering the entire course syllabus: Time Value of Money, Fixed Income Valuation & Duration, Equity Valuation (DDM), Project Valuation (NPV), Portfolio Theory & CAPM, Options (Payoffs, Put-Call Parity, Binomial Option Pricing) and M&A. Formula sheet provided; financial/scientific calculator permitted.
+  - **Format**: Comprehensive written exam covering the entire course syllabus: Time Value of Money, Fixed Income Valuation & Duration, Equity Valuation (DDM), Project Valuation (NPV), Portfolio Theory & CAPM, Capital Structure & Payout Policy, and Options (Payoffs, Put-Call Parity, Binomial Option Pricing & Black-Scholes). Formula sheet provided; financial/scientific calculator permitted.
 - **Midterm Exam**: Completed on **October 19, 2026** (solutions reviewed in Session 15).
 - **Recent Sessions & Final Course Roadmap**:
-  - Session 24 (Nov 23): Put-Call Parity, Intrinsic Value & Binomial Option Pricing.
-  - Session 25 (Nov 25): Multi-period Option Pricing & Black-Scholes introduction.
-  - Session 26 (Nov 30): Mergers, Acquisitions & Restructuring (Problem Set 4 due).
-  - Session 27 (Dec 02): Final Review & Practice Exam questions (*Sample Final 1 & 2*).
+  - Session 22 (Nov 16): Capital Structure and Payout Policy.
+  - Session 23 (Nov 18): Options I — Payoffs and Strategies.
+  - Session 24 (Nov 23): Options II — Put-Call Parity, Bounds and the Binomial Model.
+  - Session 25 (Nov 25): Options III — Multi-Period Binomial Trees, Black-Scholes-Merton, Greeks & VIX.
+  - Session 26 (Nov 30): Final Review I — Time Value of Money, Bonds, Equity Valuation and Portfolio Theory.
+  - Session 27 (Dec 02): Final Review II — Bonds, Portfolio Theory, CAPM and Options (*Sample Finals A & B*).
 
 ## 🧭 Course Structure & Core Blocks
 - **Covered Topics**:
@@ -55,6 +57,10 @@
 - [19   Session 19 Fall2026](./02_presentaciones/19 - Session_19_Fall2026.pdf)
 - [20   Session 20 Fall2026](./02_presentaciones/20 - Session_20_Fall2026.pdf)
 - [21   Session 21 Fall2026](./02_presentaciones/21 - Session_21_Fall2026.pdf)
+- [22   Session 22 Fall2026](./02_presentaciones/22 - Session_22_Fall2026.pdf)
+- [23   Session 23 Fall2026](./02_presentaciones/23 - Session_23_Fall2026.pdf)
+- [24   Session 24 Fall2026](./02_presentaciones/24 - Session_24_Fall2026.pdf)
+- [25   Session 25 Fall2026](./02_presentaciones/25 - Session_25_Fall2026.pdf)
 
 ## Resúmenes y transcripciones
 - [31/08/2026 - Nyu Foundations Of Finance Session 01 Ficha](./01_transcripciones/2026_08_31_NYU_Foundations_of_Finance_Session_01_Ficha.md)
@@ -82,5 +88,6 @@
 - [23/11/2026 - Nyu Foundations Of Finance Session 24 Ficha](./01_transcripciones/2026_11_23_NYU_Foundations_of_Finance_Session_24_Ficha.md)
 - [25/11/2026 - Nyu Foundations Of Finance Session 25 Ficha](./01_transcripciones/2026_11_25_NYU_Foundations_of_Finance_Session_25_Ficha.md)
 - [30/11/2026 - Nyu Foundations Of Finance Session 26 Ficha](./01_transcripciones/2026_11_30_NYU_Foundations_of_Finance_Session_26_Ficha.md)
+- [02/12/2026 - Nyu Foundations Of Finance Session 27 Ficha](./01_transcripciones/2026_12_02_NYU_Foundations_of_Finance_Session_27_Ficha.md)
 
 <!-- AUTO-GENERATED: END -->
