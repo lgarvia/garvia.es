@@ -8,7 +8,7 @@
 - **Examen Final Oficial (Convocatoria Ordinaria)**:
   - Celebración dentro del **1.er periodo oficial de evaluación de Comillas ICADE** (enero de 2027), según el calendario académico general fijado por Secretaría General / Jefatura de Estudios.
   - **Ponderación**: Examen final oficial (50%), exámenes parciales / pruebas intermedias (30%) y casos prácticos / participación continua (20%).
-- **Fase Actual del Curso**: Bloque 3 y siguientes (Mercados de capitales, productos e instrumentos de inversión, servicios de intermediación y MiFID II).
+- **Cierre y Bloque 3 Completado**: Blockchain, Bitcoin, Ethereum, *smart contracts*, DeFi e IA aplicada a servicios financieros. El **examen final es acumulativo** y abarca todo el temario del curso (Bloques 1, 2 y 3).
 
 ## 🧭 Estructura del Curso
 - **Bloques temáticos principales**:
@@ -53,5 +53,6 @@
 - [12/11/2026 - Sesión 10 E2A 2026](./01_transcripciones/2026_11_12_Sesión_10_E2A_2026.md)
 - [19/11/2026 - Sesión 11 E2A 2026](./01_transcripciones/2026_11_19_Sesión_11_E2A_2026.md)
 - [26/11/2026 - Sesión 12 E2A 2026](./01_transcripciones/2026_11_26_Sesión_12_E2A_2026.md)
+- [03/12/2026 - Sesión 13 E2A 2026](./01_transcripciones/2026_12_03_Sesión_13_E2A_2026.md)
 
 <!-- AUTO-GENERATED: END -->
