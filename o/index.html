@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Abrir en Obsidian</title>
+  <style>
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      background: #111;
+      color: #eee;
+      display: flex;
+      min-height: 100vh;
+      margin: 0;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 1.5rem;
+    }
+    .card { max-width: 420px; }
+    a.btn {
+      display: inline-block;
+      margin-top: 1rem;
+      padding: 0.85rem 1.4rem;
+      background: #7c3aed;
+      color: #fff;
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: 600;
+    }
+    p.muted { color: #999; font-size: 0.9rem; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <p id="status">Abriendo ficha en Obsidian…</p>
+    <a id="open-btn" class="btn" href="#" style="display:none;">Abrir en Obsidian</a>
+    <p class="muted" id="hint" style="display:none;">Si no se abre automáticamente, pulsa el botón.</p>
+  </div>
+  <script>
+    (function () {
+      var raw = window.location.hash ? window.location.hash.slice(1) : "";
+      var status = document.getElementById("status");
+      var btn = document.getElementById("open-btn");
+      var hint = document.getElementById("hint");
+      if (!raw) {
+        status.textContent = "Falta la ruta de la ficha (#...).";
+        return;
+      }
+      var decoded;
+      try {
+        decoded = decodeURIComponent(raw);
+      } catch (e) {
+        decoded = raw;
+      }
+      var uri = "obsidian://open?vault=00%20Obsidian%20Vault&file=" + encodeURIComponent(decoded);
+      btn.href = uri;
+      btn.style.display = "inline-block";
+      hint.style.display = "block";
+      window.location.replace(uri);
+    })();
+  </script>
+</body>
+</html>
