@@ -40,12 +40,13 @@
   </div>
   <script>
     (function () {
-      var raw = window.location.hash ? window.location.hash.slice(1) : "";
+      var params = new URLSearchParams(window.location.search);
+      var raw = params.get("f") || (window.location.hash ? window.location.hash.slice(1) : "");
       var status = document.getElementById("status");
       var btn = document.getElementById("open-btn");
       var hint = document.getElementById("hint");
       if (!raw) {
-        status.textContent = "Falta la ruta de la ficha (#...).";
+        status.textContent = "Falta la ruta de la ficha (?f=...).";
         return;
       }
       var decoded;
