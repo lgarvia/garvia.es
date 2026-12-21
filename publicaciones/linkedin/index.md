@@ -1,6 +1,33 @@
 # Publicaciones en LinkedIn
 
 <!-- AUTO-GENERATED: START -->
+- **17/12/2026** — El BCE vuelve a subir tipos - Cambio de época en el BCE  
+  📌 [Ver publicación](https://www.linkedin.com/posts/garvia_el-bce-vuelve-a-subir-tipos-cambio-de-%C3%A9poca-share-7539273066225336320-KNgb/)
+
+- **16/12/2026** — 640.000 M€ de deuda europea en manos de hedge funds en Caimán  
+  📌 [Ver publicación](https://www.linkedin.com/posts/garvia_640000-m-de-deuda-europea-en-manos-de-hedge-share-7538744542431268866-C4jD/)
+
+- **14/12/2026** — La fragilidad de la IA  
+  📌 [Ver publicación](https://www.linkedin.com/posts/garvia_la-fragilidad-de-la-ia-anthropic-ha-salido-share-7537986504778809345-YSDT/)
+
+- **11/12/2026** — Menos es más.  
+  📌 [Ver publicación](https://www.linkedin.com/posts/garvia_menos-es-m%C3%A1s-mola-nano-banana-os-deseo-share-7537191780820164610-r3fV/)
+
+- **09/12/2026** — La FED acaba de anunciar una nueva subida de tipos  
+  📌 [Ver publicación](https://www.linkedin.com/posts/garvia_kevin-warsh-sube-tipos-9-de-diciembre-2026-ugcPost-7536526752697778176-PglI/)
+
+- **07/12/2026** — Cuando heredas una gestión, el papel aguanta todo  
+  📌 [Ver publicación](https://www.linkedin.com/posts/garvia_cuando-heredas-una-gesti%C3%B3n-el-papel-aguanta-ugcPost-7535358382963081216-VQlr/)
+
+- **06/12/2026** — Feliz 4º cumpleaños, GePeTo  
+  📌 [Ver publicación](https://www.linkedin.com/posts/garvia_feliz-4%C2%BA-cumplea%C3%B1os-gepeto-cada-puente-share-7535051580161609728--hPu/)
+
+- **02/12/2026** — HOUSE OF CHIPS | Nada es lo que parece.  
+  📌 [Ver publicación](https://www.linkedin.com/posts/garvia_house-of-chips-nada-es-lo-que-parece-share-7533919024393437184-MY4S/)
+
+- **30/11/2026** — Se acabaron las elecciones. Ahora, a trabajar  
+  📌 [Ver publicación](https://www.linkedin.com/posts/garvia_se-acabaron-las-elecciones-ahora-a-trabajar-share-7532920722348900352-aUwI/)
+
 - **26/11/2026** — ¿Quién pagará las promesas del Gobierno?  
   📌 [Ver publicación](https://www.linkedin.com/posts/garvia_qui%C3%A9n-pagar%C3%A1-las-promesas-del-gobierno-ugcPost-7531522116693839872-Oz2y/)
 

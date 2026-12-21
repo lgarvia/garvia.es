@@ -1,11 +1,11 @@
 # Financial Markets (International) — Fall 2026
 
 ## 📢 Key Dates & Exams
-- **Final Exam**: **Wednesday, December 2, 2026** (in class).
+- **Final Exam**: ✅ Completed on **Wednesday, December 2, 2026** (in class).
   - **Weight**: 50% of the overall course grade.
-  - **Format**: Comprehensive assessment covering all topics, written by hand (calculator permitted). Special focus on Fixed Income valuation, interest rate risk, and macroeconomic/monetary policy implications.
-- **Midterm Exam**: Completed on **Monday, October 26, 2026** (review and feedback provided in Session 11).
-- **Post-Midterm Focus**: Lessons 5 & 6 (Other Financial Institutions, AMMs / DeFi, and Fixed Income Markets).
+  - **Format**: Comprehensive assessment covering all topics, written by hand (calculator permitted), covering Fixed Income valuation, interest rate risk, equity markets, derivatives, and macroeconomic/monetary policy implications.
+- **Midterm Exam**: ✅ Completed on **Monday, October 26, 2026** (review and feedback provided in Session 11).
+- **Second Half Covered**: Lessons 5–8 (Other Financial Institutions, AMMs / DeFi, Fixed Income Markets, Equity Markets, and Derivatives).
 
 ## 🧭 Course Structure & Core Blocks
 - **Main Lessons**:

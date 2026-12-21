@@ -5,9 +5,11 @@ Curso 2026-2027 (MUGRF — ICADE)
 - **Metodología y Evaluación Continua**:
   - Evaluación basada en **proyectos aplicados, cuadernos técnicos en Obsidian y resolución de casos de riesgo empresarial e IA**, sin examen final teórico convencional de aula.
   - La calificación final pondera los entregables de análisis macro, financiero y de gobierno corporativo.
-- **Hitos Recientes y Masterclasses**:
+- **Hitos y Sesiones del Primer Cuatrimestre**:
   - *Sesión 02*: Masterclass Allianz — Gestión de riesgos aseguradores, modelo de balance bajo Solvencia II vs. Basilea y programa de becas profesionales.
-  - *Sesión 03*: Ética y Deontología en la Gestión de Riesgos — Gobernanza corporativa, prevención de fraude, sesgos algorítmicos y toma de decisiones éticas ante la IA.
+  - *Sesiones 03–07*: Ética, Persona, Teorías Éticas, Valoración (caso Nvidia) y Fraude Financiero (casos Gowex y Madoff).
+  - *Sesión 08 (02/12)*: Transformación tecnológica, regulación y delitos económicos (*Project Finance*, estafa y riesgo regulatorio).
+  - *Sesión 09 (10/12)*: Inteligencia artificial agéntica, autonomía y responsabilidad profesional (con Miguel Ángel Domínguez, presidente de Alastria).
 
 ## 🧭 Estructura del Curso
 - **Bloques temáticos principales**:
@@ -45,6 +47,7 @@ Curso 2026-2027 (MUGRF — ICADE)
 - [16/11/2026 - Mugrf Sesión 05 Valoración Nvidia](./01_transcripciones/2026_11_16_MUGRF_Sesión_05_Valoración_Nvidia.md)
 - [20/11/2026 - Mugrf Sesión 06 Ética03 Teorías Éticas](./01_transcripciones/2026_11_20_MUGRF_Sesión_06_Ética03_Teorías_Éticas.md)
 - [23/11/2026 - Mugrf Sesión 07 El Bien Y El Mal](./01_transcripciones/2026_11_23_MUGRF_Sesión_07_El bien y el mal.md)
-- [02/12/2026 - Mugrf Sesión 08 El Bien Y El Mal](./01_transcripciones/2026_12_02_MUGRF_Sesión_08_El bien y el mal.md)
+- [02/12/2026 - Mugrf Sesión 08 Transformación Tecnológica Regulación Y Delitos Económicos](./01_transcripciones/2026_12_02_MUGRF_Sesión_08_Transformación_tecnológica_regulación_y_delitos_económicos.md)
+- [10/12/2026 - Mugrf Sesión 09 Ia Agéntica Autonomía Y Responsabilidad](./01_transcripciones/2026_12_10_MUGRF_Sesión_09_IA_agéntica_autonomía_y_responsabilidad.md)
 
 <!-- AUTO-GENERATED: END -->

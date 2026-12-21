@@ -1,5 +1,32 @@
 # Apariciones en medios
 
+- **17/12/2026** — LinkedIn Noticias · Miguel Ángel Moreno Ramos · El BCE no sorprende y vuelve a subir tipos  
+  📌 [Ver intervención](https://www.linkedin.com/news/story/el-bce-no-sorprende-y-vuelve-a-subir-tipos-7907060)
+
+- **15/12/2026** — Intereconomía · A media sesión · Análisis económico con Luis Garvía: cumbre del G20 y riesgos de la IA  
+  📌 [Ver intervención](https://www.ivoox.com/analisis-economico-luis-garvia-cumbre-del-g20-audios-mp3_rf_185376625_1.html)
+
+- **11/12/2026** — Telecinco · La Mirada Crítica · Aplazamiento del Consejo Europeo de Presupuestos  
+  📌 [Ver intervención](https://www.mediasetinfinity.es/programas-tv/la-mirada-critica/2026/episodios/programa-826-40_020910905/player/)
+
+- **11/12/2026** — Negocios TV · Business Connection · Rueda de prensa de la FED  
+  📌 [Ver intervención](https://www.youtube.com/watch?v=KLeoMdYXaDY)
+
+- **10/12/2026** — LinkedIn Noticias · Ainhoa Iriberri · Los mejores 'posts' de la semana en LinkedIn  
+  📌 [Ver intervención](https://www.linkedin.com/news/story/los-mejores-posts-de-la-semana-en-linkedin-7872052)
+
+- **09/12/2026** — Intereconomía · Marta Isern · Especial FED | Lenguaje belicista + dotplot  
+  📌 [Ver intervención](https://www.ivoox.com/vision-global-especial-fed-09-12-2026-audios-mp3_rf_185126216_1.html)
+
+- **05/12/2026** — La sexta · Sexta Xplica · Primer programa después de las elecciones  
+  📌 [Ver intervención](https://www.atresplayer.com/lasexta/programas/lasexta-xplica/2026/05-12-26-el-psoe-se-rearma_6b128c650f8b620007dae487/)
+
+- **01/12/2026** — Intereconomía · A media sesión · Análisis económico con Luis Garvía: retos económicos del próximo Gobierno  
+  📌 [Ver intervención](https://www.intereconomia.com/programas/analisis-economico-con-luis-garvia-retos-economicos-del-proximo-gobierno-20261201-1326/)
+
+- **30/11/2026** — LinkedIn Noticias · Miguel Ángel Moreno Ramos · Los retos económicos del próximo Gobierno  
+  📌 [Ver intervención](https://www.linkedin.com/news/story/los-retos-econ%C3%B3micos-del-pr%C3%B3ximo-gobierno-7829404)
+
 - **28/11/2026** — Cope · Fernado Haro · Reincorporación de Jensen Huang al frente de Nvidia tras las caídas bursátiles  
   📌 [Ver intervención](https://www.cope.es/programas/la-manana-fin-de-semana/horas-completas/06-00h-28-nov-2026-manana-semana-20261128_3484175.html)
 

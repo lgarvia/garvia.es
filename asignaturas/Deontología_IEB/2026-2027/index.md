@@ -2,20 +2,16 @@
 
 ## 📢 Fechas Clave, Parciales y Evaluación
 
-- **Segundo Examen Parcial Liberatorio**:
-  - **Fecha**: **Jueves, 26 de noviembre de 2026** (en horario habitual de clase: 10:30 – 12:40 h).
-  - **Materia**: Evaluación global del curso, con **especial peso en los Bloques 5 al 7** impartidos desde el primer parcial (El Bien y el Mal, Complejidad y toma de decisiones, La Empresa y la deontología profesional; casos Gowex y Madoff, impacto de la IA y autonomía moral).
-  - **Enfoque de la prueba**: Razonamiento conceptual, juicio moral fundado y resolución de dilemas éticos reales («el criterio no se delega»).
+- **Evaluación Finalizada (Primer Cuatrimestre)**:
+  - ✅ *Primer Parcial Liberatorio*: Celebrado el **5 de noviembre de 2026** (Bloques 1 al 4).
+  - ✅ *Segundo Parcial Liberatorio*: Celebrado el **26 de noviembre de 2026** (Bloques 5 al 7: El Bien y el Mal, Complejidad y toma de decisiones, La Empresa y la deontología profesional; casos Gowex y Madoff, impacto de la IA y autonomía moral).
+  - ✅ *Examen Final Ordinario*: Celebrado el **17 de diciembre de 2026** (para alumnos que no liberaron por evaluación continua).
 
 - **Sistema de Evaluación Liberatoria**:
-  - Evaluación continua articulada en **dos exámenes parciales liberatorios**.
-  - **Requisitos para liberar por parciales**: Para liberar la asignatura por evaluación continua y quedar exento de concurrir al examen final ordinario, es necesario cumplir conjuntamente:
+  - Evaluación continua articulada en **dos exámenes parciales liberatorios**, con enfoque en razonamiento conceptual, juicio moral fundado y resolución de dilemas éticos reales («el criterio no se delega»).
+  - **Requisitos para liberar por parciales**: Para liberar la asignatura por evaluación continua y quedar exento de concurrir al examen final ordinario, era necesario cumplir conjuntamente:
     1. Obtener una calificación **mínima de 6,0 en cada parcial** (al menos 6,0 tanto en el primer parcial como en el segundo parcial).
     2. Obtener una **nota media superior a 6,0 (> 6,0)** entre ambos parciales.
-  - Los alumnos que no alcancen estos dos requisitos deberán presentarse al examen final ordinario.
-  - *Primer Parcial Liberatorio*: Celebrado el 5 de noviembre de 2026 (Bloques 1 al 4).
-  - *Segundo Parcial Liberatorio*: Celebrado el 26 de noviembre de 2026 (Bloques 5 al 7).
-- **Examen Final Ordinario**: Convocatoria oficial fijada por Jefatura de Estudios del IEB para alumnos que no liberen por evaluación continua.
 
 ## 🧭 Estructura del Curso y Evaluación
 - **Bloques temáticos**:

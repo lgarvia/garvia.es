@@ -2,12 +2,8 @@
 
 ## 📢 Course Progress, Key Dates & Exams
 - **Final Exam Sittings**:
-  - 🗓️ **Early Sitting (Convocatoria Adelantada)**: **Friday, December 4, 2026 at 16:00 h (4:00 PM)**.
-    - Specifically scheduled for students with authorized travel / schedule conflicts who requested taking the exam early.
-    - Location: NYU Madrid (Calle del Barquillo, 13).
-  - 🗓️ **Regular Sitting (Convocatoria Ordinaria)**: **Wednesday, December 9, 2026 at 17:00 h (5:00 PM)**.
-    - Regular class slot for all other students.
-    - Location: NYU Madrid (Calle del Barquillo, 13).
+  - ✅ **Early Sitting (Convocatoria Adelantada)**: Completed on **Friday, December 4, 2026 at 16:00 h (4:00 PM)** at NYU Madrid (Calle del Barquillo, 13).
+  - ✅ **Regular Sitting (Convocatoria Ordinaria)**: Completed on **Wednesday, December 9, 2026 at 17:00 h (5:00 PM)** at NYU Madrid (Calle del Barquillo, 13).
   - **Weight**: 45% of the overall course grade.
   - **Format**: Comprehensive written exam covering the entire course syllabus: Time Value of Money, Fixed Income Valuation & Duration, Equity Valuation (DDM), Project Valuation (NPV), Portfolio Theory & CAPM, Capital Structure & Payout Policy, and Options (Payoffs, Put-Call Parity, Binomial Option Pricing & Black-Scholes). Formula sheet provided; financial/scientific calculator permitted.
 - **Midterm Exam**: Completed on **October 19, 2026** (solutions reviewed in Session 15).
